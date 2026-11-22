@@ -2,9 +2,9 @@
 
 ## Project Overview
 
-The Event Management System is a database management project developed using MySQL. It is designed to manage events, participants, registrations, attendance, and certificates efficiently.
+The Event Management System is a database management project developed using MySQL. It is designed to manage events, participants, registrations, attendance and certificates efficiently.
 
-This project demonstrates the practical implementation of SQL concepts, relational database design, data manipulation, and retrieval operations.
+This project demonstrates the practical implementation of SQL concepts, relational database design, data manipulation and retrieval operations.
 
 ## Objectives
 
